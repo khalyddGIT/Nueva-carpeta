@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: dasha-comercial
+
+  profiles:
+    active: prod
+
+  jackson:
+    property-naming-strategy: SNAKE_CASE
+    serialization:
+      write-dates-as-timestamps: false
+    date-format: yyyy-MM-dd'T'HH:mm:ss
+    time-zone: America/Lima
+
+server:
+  port: 8080
+
+app:
+  jwt:
+    secret: dashaComercialSecretKey2026SuperSeguraHS512AlgoritmoParaJWT
+    expiration-minutes: 1440
